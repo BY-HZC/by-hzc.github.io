@@ -43,9 +43,18 @@
     font-weight: 600 !important;
   }
 </style>
+<style>
+  img[src*="swiper"], [style*="swiper"], :has(> img[src*="swiper"]) {
+    height: 360px !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    object-position: 50% 0% !important;
+    background-position: 50% 0% !important;
+  }
+</style>
 </head><body class="" data-animation="true">
 <a class="skip-link" href="#main">跳至内容</a>
-<div id="swiper-container"><img src="/images/theme/beij.jpg" alt="" fetchpriority="high"><div class="shadow"></div></div>
+<div id="swiper-container"><img src="/media/images/swiper.jpg" alt="" fetchpriority="high"><div class="shadow"></div></div>
 <div class="body-page-view">
 <div id="header-container" class="header-top"><div class="logo"><a href="/">Minuo&#39;s blog</a></div>
 <button class="menu-toggle" aria-label="打开导航菜单" aria-controls="site-menu" aria-expanded="false"><span class="line line-1"></span><span class="line line-2"></span><span class="line line-3"></span></button>

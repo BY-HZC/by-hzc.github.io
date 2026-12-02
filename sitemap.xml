@@ -2,85 +2,49 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://by-hzc.github.io/</loc>
-    <lastmod>2026-12-02T20:23:34+08:00</lastmod>
+    <lastmod>2026-12-02T20:45:19+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://by-hzc.github.io/post/hello-gridea-pro/</loc>
-    <lastmod>2026-12-02T15:52:39+08:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://by-hzc.github.io/post/quick-start/</loc>
-    <lastmod>2026-12-02T15:52:39+08:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://by-hzc.github.io/post/why-we-write/</loc>
-    <lastmod>2026-12-02T15:52:39+08:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://by-hzc.github.io/post/indie-blog-is-not-dead/</loc>
-    <lastmod>2026-12-02T15:52:39+08:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://by-hzc.github.io/post/why-i-revived-gridea/</loc>
-    <lastmod>2026-12-02T15:52:39+08:00</lastmod>
+    <loc>https://by-hzc.github.io/post/ru-he-zhao-dong-man-zi-yuan-dong-hua-pianzi-yuan-sou-suo-zai-xian-guan-kan-zi-yuan-xia-zai-xin-fan-zi-xun-dong-man-lun-tan/</loc>
+    <lastmod>2026-12-02T20:42:02+08:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://by-hzc.github.io/post/</loc>
-    <lastmod>2026-12-02T20:23:34+08:00</lastmod>
+    <lastmod>2026-12-02T20:45:19+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://by-hzc.github.io/memos/</loc>
-    <lastmod>2026-12-02T20:23:34+08:00</lastmod>
+    <lastmod>2026-12-02T20:45:19+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://by-hzc.github.io/tags/</loc>
-    <lastmod>2026-12-02T20:23:34+08:00</lastmod>
+    <lastmod>2026-12-02T20:45:19+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://by-hzc.github.io/archives/</loc>
-    <lastmod>2026-12-02T20:23:34+08:00</lastmod>
+    <lastmod>2026-12-02T20:45:19+08:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://by-hzc.github.io/tag/gridea/</loc>
-    <lastmod>2026-12-02T20:23:34+08:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://by-hzc.github.io/tag/gridea-pro/</loc>
-    <lastmod>2026-12-02T20:23:34+08:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://by-hzc.github.io/tag/getting-started/</loc>
-    <lastmod>2026-12-02T20:23:34+08:00</lastmod>
+    <loc>https://by-hzc.github.io/tag/anime/</loc>
+    <lastmod>2026-12-02T20:45:19+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://by-hzc.github.io/links/</loc>
-    <lastmod>2026-12-02T20:23:34+08:00</lastmod>
+    <lastmod>2026-12-02T20:45:19+08:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
