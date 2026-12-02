@@ -1,0 +1,1 @@
+window.SITE_CONFIG = {root:new URL(document.querySelector('.logo a').href).pathname, gsap:{enable:document.body.dataset.animation !== 'false' && !matchMedia('(prefers-reduced-motion: reduce)').matches,entrance_stagger:0.08,scroll_trigger:true,parallax:true,hover_effect:true}};

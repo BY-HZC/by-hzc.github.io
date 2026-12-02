@@ -1,0 +1,3 @@
+document.querySelector('.back-top').addEventListener('click',()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const b=document.querySelector('.menu-toggle');if(b.getAttribute('aria-expanded')==='true'){b.click();b.focus();}}});
+const badge=document.querySelector('[data-since]');if(badge){const start=Date.parse(badge.dataset.since);function tick(){if(!Number.isFinite(start)){badge.parentElement.hidden=true;return}const s=Math.max(0,Math.floor((Date.now()-start)/1000));badge.textContent=Math.floor(s/86400)+' 天 '+Math.floor(s%86400/3600)+' 时 '+Math.floor(s%3600/60)+' 分 '+s%60+' 秒';}tick();setInterval(tick,1000)}
