@@ -2,61 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://by-hzc.github.io/</loc>
-    <lastmod>2026-12-03T22:35:54+08:00</lastmod>
+    <lastmod>2026-12-03T22:38:11+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://by-hzc.github.io/post/Tutorial-2/</loc>
-    <lastmod>2026-12-03T22:19:52+08:00</lastmod>
+    <lastmod>2026-12-03T22:38:00+08:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://by-hzc.github.io/post/Tutorial%201/</loc>
-    <lastmod>2026-12-03T22:20:01+08:00</lastmod>
+    <loc>https://by-hzc.github.io/post/Tutorial-1/</loc>
+    <lastmod>2026-12-02T20:39:55+08:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://by-hzc.github.io/post/</loc>
-    <lastmod>2026-12-03T22:35:54+08:00</lastmod>
+    <lastmod>2026-12-03T22:38:11+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://by-hzc.github.io/memos/</loc>
-    <lastmod>2026-12-03T22:35:54+08:00</lastmod>
+    <lastmod>2026-12-03T22:38:11+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://by-hzc.github.io/tags/</loc>
-    <lastmod>2026-12-03T22:35:54+08:00</lastmod>
+    <lastmod>2026-12-03T22:38:11+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://by-hzc.github.io/archives/</loc>
-    <lastmod>2026-12-03T22:35:54+08:00</lastmod>
+    <lastmod>2026-12-03T22:38:11+08:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://by-hzc.github.io/tag/anime/</loc>
-    <lastmod>2026-12-03T22:35:54+08:00</lastmod>
+    <lastmod>2026-12-03T22:38:11+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://by-hzc.github.io/tag/kan-fan-jiao-cheng/</loc>
-    <lastmod>2026-12-03T22:35:54+08:00</lastmod>
+    <lastmod>2026-12-03T22:38:11+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://by-hzc.github.io/links/</loc>
-    <lastmod>2026-12-03T22:35:54+08:00</lastmod>
+    <lastmod>2026-12-03T22:38:11+08:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
