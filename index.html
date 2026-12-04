@@ -64,6 +64,21 @@
     font-weight: normal;
   }
 </style>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("span, div, p").forEach(function (el) {
+      if (el.children.length > 0) return;
+      if (/^\s*\d+\s*字\s*[·•]\s*\d+\s*分钟\s*$/.test(el.textContent)) {
+        el.textContent = el.textContent.replace(/\s*[·•]\s*\d+\s*分钟/, "");
+      } else if (/^\s*[·•]?\s*\d+\s*分钟\s*$/.test(el.textContent)) {
+        if (el.previousSibling && /^[·•\s]+$/.test(el.previousSibling.textContent)) {
+          el.previousSibling.textContent = "";
+        }
+        el.style.display = "none";
+      }
+    });
+  });
+</script>
 </head><body class="is-home" data-animation="true">
 <a class="skip-link" href="#main">跳至内容</a>
 <div id="swiper-container"><img src="/media/images/swiper.jpg" alt="" fetchpriority="high"><div class="shadow"></div></div>
