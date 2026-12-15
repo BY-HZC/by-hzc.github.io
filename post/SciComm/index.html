@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN" class="no-gsap">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="generator" content="Gridea Pro 1.3.0">
+<meta name="generator" content="Gridea Pro 1.4.0">
 <title>视频格式基础知识 · Minuo&#39;s blog</title>
 <meta name="description" content="写下我所见的">
 <meta property="og:title" content="视频格式基础知识"><meta property="og:type" content="article">
@@ -105,7 +105,7 @@
 
 <main class="post-page" id="main"><div class="post-container"><article class="post-article"><header class="post-header"><h1 class="post-title">视频格式基础知识</h1><div class="post-meta"><div class="meta-item"><time class="post-time" datetime="2026-12-12T23:30:39+08:00">2026-12-12</time></div><p class="meta-item"><a class="post-tag-link" href="/tag/SciComm/">#我爱科普</a> </p><span class="meta-item">9490 字 · 15 分钟</span></div></header>
 
-
+<details class="post-toc"><summary>文章目录</summary><ul class="markdownIt-TOC"><li><a href="#本教程将分以下模块详细叙述">本教程将分以下模块详细叙述：</a></li><li><a href="#1封装格式mp4mkv-vs-媒体格式h264flacaac">1、封装格式(MP4/MKV…) vs 媒体格式(H.264/FLAC/AAC…)</a></li><li><a href="#2视频的基础参数分辨率帧率和码率">2、视频的基础参数：分辨率，帧率和码率。</a></li><li><a href="#3图像的表示方法rgb模型-vs-yuv模型">3、图像的表示方法：RGB模型 vs YUV模型</a></li><li><a href="#4色深">4、色深</a></li><li><a href="#5色度半采样">5、色度半采样</a></li><li><a href="#6空间上的低频与高频平面纹理和线条">6、空间上的低频与高频：平面，纹理和线条</a></li><li><a href="#7时间上的低频与高频动态">7、时间上的低频与高频：动态</a></li><li><a href="#8清晰度与画质简述">8、清晰度与画质简述</a></li></ul></details>
 <div class="post-content"><p>本教程意在讲述一些视频音频制作的基础知识和术语，适合不了解压片原理的收片党们自学。它可以比较详细地回答以下常见的问题：</p>
 <ul>
 <li>MP4/MKV 这些格式有什么区别？哪个画质好？</li>
@@ -116,7 +116,7 @@
 <li>线条，平面，纹理这些到底是什么意思？视频为啥还有高频低频？</li>
 <li>码率越高的视频画质越好么？</li>
 </ul>
-<h2 id="heading">本教程将分以下模块详细叙述：</h2>
+<h2 id="本教程将分以下模块详细叙述">本教程将分以下模块详细叙述：</h2>
 <ol>
 <li>封装格式（MP4/MKV…）vs 媒体格式（H.264/FLAC/AAC…）</li>
 <li>视频的基础参数：分辨率、帧率和码率</li>
@@ -127,7 +127,7 @@
 <li>时间上的低频与高频：动态</li>
 <li>清晰度与画质简述</li>
 </ol>
-<h2 id="1mp4mkv-vs-h264flacaac">1、封装格式(MP4/MKV…) vs 媒体格式(H.264/FLAC/AAC…)</h2>
+<h2 id="1封装格式mp4mkv-vs-媒体格式h264flacaac">1、封装格式(MP4/MKV…) vs 媒体格式(H.264/FLAC/AAC…)</h2>
 <p>MP4+MKV是你下载的视频文件最常见的种类。这些文件其实类似一个包裹，它的后缀则是包裹的包装方式。这些包裹里面，包含了视频（只有图像），音频（只有声音），字幕等。当播放器在播放的时候，首先对这个包裹进行拆包（专业术语叫做分离/splitting）,把其中的视频、音频等拿出来，再进行播放。</p>
 <p>⠀</p>
 <p>既然它们只是一个包裹，就意味着这个后缀不能保证里面的东西是啥，也不能保证到底有多少东西。包裹里面的每一件物品，我们称之为轨道(track)，一般有这么些：</p>
@@ -154,7 +154,7 @@
 </ol>
 <p>除此之外，这两个格式很大程度上可以互相代替。比如它们都支持封装AVC和HEVC，包括8bit/10bit的精度。所以MP4画质不如MKV好，这种论断是非常无知的——它们完全可以封装一样的视频。</p>
 <p>为什么会有这样的分歧，就是历史原因了。MKV是民间研发，为了代替古老的AVI，从而更好地支持H264，它开发和修改的灵活度使得它可以兼容flac/ass这类非工业标准的格式；而MP4则是出生豪门，作为工业标准，替代更古老的MPG，作为新一代视频/音频封装服务的。</p>
-<h2 id="2">2、视频的基础参数：分辨率，帧率和码率。</h2>
+<h2 id="2视频的基础参数分辨率帧率和码率">2、视频的基础参数：分辨率，帧率和码率。</h2>
 <p>视频是由连续的图像构成的。每一张图像，我们称为一帧(frame)。图像则是由像素(pixel)构成的。一张图像有多少像素，称为这个图像的分辨率。比如说1920×1080的图像，说明它是由横纵1920×1080个像素点构成。视频的分辨率就是每一帧图像的分辨率。</p>
 <p>⠀</p>
 <p>一个视频，每一秒由多少图像构成，称为这个视频的帧率(frame-rate)。常见的帧率有24000/1001=23.976, 30000/1001=29.970, 60000/1001=59.940, 25.000, 50.000等等。这个数字是一秒钟内闪过的图像的数量。比如23.976，就是1001秒内，有24000张图像。视频的帧率是可以是恒定的(cfr, Const Frame-Rate)，也可以是变化的(vfr, Variable Frame-Rate)</p>
@@ -166,7 +166,7 @@
 <p>⠀</p>
 <p>当视频文件的时间基本相同的时候（比如现在一集番大概是24分钟），码率和体积基本上是等价的，都是用来描述视频大小的参数。长度分辨率都相同的文件，体积不同，实际上就是码率不同。</p>
 <p>码率也可以解读为单位时间内，用来记录视频的数据总量。码率越高的视频，意味着用来记录视频的数据量越多，潜在的解读就是视频可以拥有更好的质量。（注意，仅仅是潜在，后文我们会分析为什么高码率不一定等于高画质）</p>
-<h2 id="3rgb-vs-yuv">3、图像的表示方法：RGB模型 vs YUV模型</h2>
+<h2 id="3图像的表示方法rgb模型-vs-yuv模型">3、图像的表示方法：RGB模型 vs YUV模型</h2>
 <p>光的三原色是红(Red)、绿(Green)、蓝(Blue)。现代的显示器技术就是通过组合不同强度的三原色，来达成几乎任何一种可见光的颜色。图像储存中，通过记录每个像素红绿蓝强度，来记录图像的方法，称为RGB模型 (RGB Model)</p>
 <p>常见的图片格式中，PNG和BMP这两种就是基于RGB模型的。</p>
 <p>⠀</p>
@@ -198,7 +198,7 @@
 <p>几乎所有的视频格式，以及广泛使用的JPEG图像格式，都是基于YCbCr模型的。播放的时候，播放器需要将YCbCr的信息，通过计算，转换为RGB。这个步骤称为渲染（Rendering）</p>
 <p>每个通道的记录，通常是用整数来表示。比如RGB24，就是RGB各8个bit，用0~255 (8bit的二进制数范围)来表示某个颜色的强弱。YUV模型也不例外，也是用整数来表示每个通道的高低。</p>
 <p>⠀</p>
-<h2 id="4">4、色深</h2>
+<h2 id="4色深">4、色深</h2>
 <p>⠀</p>
 <p>色深(bit-depth)，就是我们通常说的8bit和10bit，是指每个通道的精度。8bit就是每个通道用一个8bit整数(0~255)代表，10bit就是用10bit整数(0~1023)来显示。16bit则是0~65535</p>
 <p>(注意，上文的表述是不严谨的，视频在编码的时候，并非一定能用到0~255的所有范围，而是可能有所保留，只用到一部分，比如16~235。这我们就不详细展开了)</p>
@@ -219,7 +219,7 @@
 <p>注意这图右边那一圈圈跟波浪一样的效果。这就是颜色精度不足的表现。</p>
 <p>10bit的优势不只在于显示精度的提高，在提高视频压缩率，减少失真方面，相对8bit也有优势。这方面就不展开了。</p>
 <p>⠀</p>
-<h2 id="5">5、色度半采样</h2>
+<h2 id="5色度半采样">5、色度半采样</h2>
 <p>⠀</p>
 <p>在YUV模型的应用中，Y和UV的重要性是不等同的。图像视频的实际储存和传输中，通常将Y以全分辨率记录，UV以减半甚至1/4的分辨率记录。这个手段被称为色度半采样(Chroma Sub-Sampling)。色度半采样可以有效减少传输带宽，和加大UV平面的压缩率，但是不可避免的会损失UV平面的有效信息。</p>
 <p>⠀</p>
@@ -234,7 +234,7 @@
 <p>⠀</p>
 <p>H264格式编码444格式，需要High 4:4:4 Predictive Profile（简称Hi444pp）。所以看到Hi444pp/yuv444之类的标示，你就需要去找压制者的陈述，为什么他要做这么个拉升。如果找不到有效的理由，你应该默认作者是在瞎做。</p>
 <p>⠀</p>
-<h2 id="6">6、空间上的低频与高频：平面，纹理和线条</h2>
+<h2 id="6空间上的低频与高频平面纹理和线条">6、空间上的低频与高频：平面，纹理和线条</h2>
 <p>⠀</p>
 <p>在视频处理中，空间(spatial)的概念指的是一帧图片以内（你可以认为就是一张图所呈现的二维空间/平面）。跟时间(temporal)相对；时间的概念就强调帧与帧之间的变换。</p>
 <p>⠀</p>
@@ -252,7 +252,7 @@
 <p>一般来说，一张图的高频信息越多，意味着这张图信息量越大，所需要记录的数据量就越多，编码所需要的运算量也越大。如果一个视频包含的空间性高频信息很多（通俗点说就是每一帧内细节很多），意味着这个视频的空间复杂度很高。</p>
 <p>记录一张图片，编码器需要决定给怎样的部分多少码率。码率在一张图内不同部分的分配，叫做码率的空间分配。分配较好的时候，往往整幅图目视观感比较统一；分配不好常见的后果，就是线条纹理尚可，背景平面区域出现大量色带色块（码率被过分的分配给线条）；或者背景颜色过渡自然，纹理模糊，线条烂掉（码率被过分的分配给非线条）。</p>
 <p>⠀</p>
-<h2 id="7">7、时间上的低频与高频：动态</h2>
+<h2 id="7时间上的低频与高频动态">7、时间上的低频与高频：动态</h2>
 <p>⠀</p>
 <p>在视频处理中，时间(temporal)的概念强调帧与帧之间的变换。跟空间(spatial)相对。</p>
 <p>⠀</p>
@@ -262,7 +262,7 @@
 <p>⠀</p>
 <p>很多人喜欢看静止的截图对比，来判断视频的画质。从观看的角度，这种做法其实并不完全科学——如果你觉得比较烂的一帧其实是取自高动态场景，那么这一帧稍微烂点无可厚非，反正观看的时候你注意不到，将码率省下来给静态部分会更好。</p>
 <p>⠀</p>
-<h2 id="8">8、清晰度与画质简述</h2>
+<h2 id="8清晰度与画质简述">8、清晰度与画质简述</h2>
 <p>⠀</p>
 <p>我们经常讨论，一个视频清晰度如何，画质好不好。但是如何给这两个术语做定义呢？</p>
 <p>⠀</p>
@@ -310,7 +310,7 @@
 <p>⠀</p>
 <p>综上，一个优秀的画质，是由片源、制作者、观看者共同决定的；码率高低也只是部分因素，并非决定性的效果。</p>
 <p>于是这篇教程就写到这里吧。它最初的目的是给学习视频制作入门的人而写，也不知道对于一般情况下，能让大家理解多少。</p>
-</div><footer class="post-footer"><nav class="post-nav" aria-label="相邻文章"><div class="post-nav-prev"></div><div class="post-nav-next"><a href="/post/Tutorial-3/" rel="next">看番教程之「压制组篇」 →</a></div></nav></footer></article></div></main>
+</div><footer class="post-footer"><nav class="post-nav" aria-label="相邻文章"><div class="post-nav-prev"><a href="/post/sciComm-1/" rel="prev">← ACG 资源命名方法一览</a></div><div class="post-nav-next"><a href="/post/Tutorial-3/" rel="next">看番教程之「压制组篇」 →</a></div></nav></footer></article></div></main>
 </div><footer class="footer-container"><div class="footer-content"><p class="footer-text">感受良好生活</p><p class="footer-text">©Minuo's blog</p></div></footer>
 <button class="back-top" aria-label="回到顶部">↑</button>
 <script src="/scripts/setup.js"></script>
@@ -320,5 +320,5 @@
 <script src="/scripts/animation.js"></script>
 <script src="/scripts/highlight.js"></script>
 <script src="/scripts/image-viewer.js"></script>
-<script src="/scripts/ui.js"></script><script>console.log("\n%c ✦ Gridea Pro v1.3.0 %c · Theme: yorukumo-classic v1.0.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
+<script src="/scripts/ui.js"></script><script>console.log("\n%c ✦ Gridea Pro v1.4.0 %c · Theme: yorukumo-classic v1.0.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
 </body></html>
