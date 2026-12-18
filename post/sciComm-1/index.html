@@ -93,6 +93,22 @@
     font-weight: normal;
   }
 </style>
+<meta name="color-scheme" content="dark">
+<style>
+  :root {
+    color-scheme: dark;
+  }
+</style>
+<script>
+  (function () {
+    document.documentElement.setAttribute('data-theme', 'dark');
+    document.documentElement.classList.add('dark');
+    try {
+      localStorage.setItem('theme', 'dark');
+    } catch (e) {}
+  })();
+</script>
+
 </head><body class="" data-animation="true">
 <a class="skip-link" href="#main">跳至内容</a>
 <div id="swiper-container"><img src="/media/images/swiper.jpg" alt="" fetchpriority="high"><div class="shadow"></div></div>
@@ -103,7 +119,7 @@
 <li><a href="/">首页</a></li><li><a href="/post">博客</a></li><li><a href="/memos">闪念</a></li><li><a href="/archives">归档</a></li><li><a href="/tags">标签</a></li><li><a href="/links">友链</a></li>
 </ul></nav></div>
 
-<main class="post-page" id="main"><div class="post-container"><article class="post-article"><header class="post-header"><h1 class="post-title">番剧资源命名大赏</h1><div class="post-meta"><div class="meta-item"><time class="post-time" datetime="2026-12-15T02:22:59+08:00">2026-12-15</time></div><p class="meta-item"><a class="post-tag-link" href="/tag/SciComm/">#我爱科普</a> </p><span class="meta-item">11871 字 · 19 分钟</span></div></header>
+<main class="post-page" id="main"><div class="post-container"><article class="post-article"><div class="post-layout"><div class="post-main"><header class="post-header"><h1 class="post-title">番剧资源命名大赏</h1><div class="post-meta"><div class="meta-item"><time class="post-time" datetime="2026-12-15T02:22:59+08:00">2026-12-15</time></div><p class="meta-item"><a class="post-tag-link" href="/tag/SciComm/">#我爱科普</a> </p><span class="meta-item">11871 字 · 19 分钟</span></div></header>
 
 <details class="post-toc"><summary>文章目录</summary><ul class="markdownIt-TOC"><li><a href="#110-字幕组压制组名称">1/10 - 字幕组/压制组名称</a></li><li><a href="#210-影视作品名标题">2/10 - 影视作品名（标题）</a></li><li><a href="#310-季数与集数期数与话数">3/10 - 季数与集数（期数与话数）</a></li><li><a href="#410-画面分辨率">4/10 - 画面分辨率</a></li><li><a href="#510-片源">5/10 - 片源</a><ul><li><a href="#1-bdmv蓝光原盘">1. BDMV（蓝光原盘）</a></li><li><a href="#2-bd-remux蓝光无损重封装">2. BD Remux（蓝光无损重封装）</a></li><li><a href="#3-bdrip蓝光压制版">3. BDRip（蓝光压制版）</a></li><li><a href="#4-web-dl流媒体直下版">4. WEB-DL（流媒体直下版）</a></li><li><a href="#5-webrip流媒体录制-二次压制版">5. WEBRip（流媒体录制 / 二次压制版）</a></li><li><a href="#6-dvdrip-tvrip-hdtv传统光盘与电视广播片源">6. DVDRip / TVRip / HDTV（传统光盘与电视广播片源）</a></li></ul></li><li><a href="#610-视频格式">6/10 - 视频格式</a><ul><li><a href="#常见封装格式容器">常见封装格式（容器）</a></li><li><a href="#常见媒体格式音视频编码">常见媒体格式（音视频编码）</a></li><li><a href="#动态范围决定画面明暗能保留多少细节">动态范围：决定画面明暗能保留多少细节</a></li><li><a href="#hdr-的主要流派">HDR 的主要流派</a></li><li><a href="#色域与色深决定色彩的细腻度与丰富度">色域与色深：决定色彩的“细腻度”与“丰富度”</a></li></ul></li><li><a href="#帧率fps每秒帧数frames-per-second">帧率（FPS）：「每秒帧数（Frames Per Second）」</a></li><li><a href="#710-音频格式">7/10 - 音频格式</a></li><li><a href="#810-字幕">8/10 - 字幕</a><ul><li><a href="#认识三大主流字幕格式srt-ass-vtt">认识三大主流字幕格式：.srt / .ass / .vtt</a><ul><li><a href="#srt字幕界的-txt-文档">.srt：字幕界的 TXT 文档</a></li><li><a href="#ass字幕界的-word-文档">.ass：字幕界的 Word 文档</a></li><li><a href="#vtt字幕界的-html-文档">.vtt：字幕界的 HTML 文档</a></li></ul></li><li><a href="#字幕的语言命名方式">字幕的语言命名方式</a></li><li><a href="#字体英文font">字体（英文：Font）</a><ul><li><a href="#字体子集化英文font-subsetting">字体子集化（英文：Font Subsetting）</a></li></ul></li></ul></li><li><a href="#910-杂项">9/10 - 杂项</a></li><li><a href="#1010-文件后缀名">10/10 - 文件后缀名</a></li></ul></details>
 <div class="post-content"><p><strong>首先对文件名的含义进行科普：</strong></p>
@@ -401,7 +417,7 @@
 <hr />
 <p>⠀</p>
 <p>如果你想对视频格式有个更深刻的认识，同样也可以看这篇文章：<a href="https://by-hzc.github.io/post/SciComm/"><span style="color: #1890FF">https://by-hzc.github.io/post/SciComm</span></a></p>
-</div><footer class="post-footer"><nav class="post-nav" aria-label="相邻文章"><div class="post-nav-prev"></div><div class="post-nav-next"><a href="/post/SciComm/" rel="next">视频格式基础知识 →</a></div></nav></footer></article></div></main>
+</div><footer class="post-footer"><nav class="post-nav" aria-label="相邻文章"><div class="post-nav-prev"></div><div class="post-nav-next"><a href="/post/SciComm/" rel="next">视频格式基础知识 →</a></div></nav></footer></div><aside class="post-toc-aside" id="post-toc-aside" aria-label="文章目录" hidden><nav class="post-toc-nav" id="post-toc-nav" aria-label="章节导航"></nav></aside></div></article></div></main>
 </div><footer class="footer-container"><div class="footer-content"><p class="footer-text">感受良好生活</p><p class="footer-text">©Minuo's blog</p></div></footer>
 <button class="back-top" aria-label="回到顶部">↑</button>
 <script src="/scripts/setup.js"></script>
@@ -411,5 +427,6 @@
 <script src="/scripts/animation.js"></script>
 <script src="/scripts/highlight.js"></script>
 <script src="/scripts/image-viewer.js"></script>
-<script src="/scripts/ui.js"></script><script>console.log("\n%c ✦ Gridea Pro v1.4.0 %c · Theme: yorukumo-classic v1.0.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
+<script src="/scripts/ui.js"></script>
+<script src="/scripts/post-toc.js"></script><script>console.log("\n%c ✦ Gridea Pro v1.4.0 %c · Theme: yorukumo-classic v1.0.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
 </body></html>

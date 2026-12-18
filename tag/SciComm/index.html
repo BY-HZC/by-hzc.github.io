@@ -92,6 +92,22 @@
     font-weight: normal;
   }
 </style>
+<meta name="color-scheme" content="dark">
+<style>
+  :root {
+    color-scheme: dark;
+  }
+</style>
+<script>
+  (function () {
+    document.documentElement.setAttribute('data-theme', 'dark');
+    document.documentElement.classList.add('dark');
+    try {
+      localStorage.setItem('theme', 'dark');
+    } catch (e) {}
+  })();
+</script>
+
 </head><body class="" data-animation="true">
 <a class="skip-link" href="#main">跳至内容</a>
 <div id="swiper-container"><img src="/media/images/swiper.jpg" alt="" fetchpriority="high"><div class="shadow"></div></div>
@@ -112,5 +128,6 @@
 <script src="/scripts/animation.js"></script>
 <script src="/scripts/highlight.js"></script>
 <script src="/scripts/image-viewer.js"></script>
-<script src="/scripts/ui.js"></script><script>console.log("\n%c ✦ Gridea Pro v1.4.0 %c · Theme: yorukumo-classic v1.0.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
+<script src="/scripts/ui.js"></script>
+<script src="/scripts/post-toc.js"></script><script>console.log("\n%c ✦ Gridea Pro v1.4.0 %c · Theme: yorukumo-classic v1.0.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
 </body></html>

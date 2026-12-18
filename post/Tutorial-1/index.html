@@ -93,6 +93,22 @@
     font-weight: normal;
   }
 </style>
+<meta name="color-scheme" content="dark">
+<style>
+  :root {
+    color-scheme: dark;
+  }
+</style>
+<script>
+  (function () {
+    document.documentElement.setAttribute('data-theme', 'dark');
+    document.documentElement.classList.add('dark');
+    try {
+      localStorage.setItem('theme', 'dark');
+    } catch (e) {}
+  })();
+</script>
+
 </head><body class="" data-animation="true">
 <a class="skip-link" href="#main">跳至内容</a>
 <div id="swiper-container"><img src="/media/images/swiper.jpg" alt="" fetchpriority="high"><div class="shadow"></div></div>
@@ -103,7 +119,7 @@
 <li><a href="/">首页</a></li><li><a href="/post">博客</a></li><li><a href="/memos">闪念</a></li><li><a href="/archives">归档</a></li><li><a href="/tags">标签</a></li><li><a href="/links">友链</a></li>
 </ul></nav></div>
 
-<main class="post-page" id="main"><div class="post-container"><article class="post-article"><header class="post-header"><h1 class="post-title">看番教程之「动画篇：资源搜索＋在线观看＋资源下载＋新番资讯＋动漫论坛」</h1><div class="post-meta"><div class="meta-item"><time class="post-time" datetime="2026-12-02T20:39:55+08:00">2026-12-02</time></div><p class="meta-item"><a class="post-tag-link" href="/tag/anime/">#Anime</a> <a class="post-tag-link" href="/tag/kan-fan-jiao-cheng/">#看番教程</a> </p><span class="meta-item">13317 字 · 22 分钟</span></div></header>
+<main class="post-page" id="main"><div class="post-container"><article class="post-article"><div class="post-layout"><div class="post-main"><header class="post-header"><h1 class="post-title">看番教程之「动画篇：资源搜索＋在线观看＋资源下载＋新番资讯＋动漫论坛」</h1><div class="post-meta"><div class="meta-item"><time class="post-time" datetime="2026-12-02T20:39:55+08:00">2026-12-02</time></div><p class="meta-item"><a class="post-tag-link" href="/tag/anime/">#Anime</a> <a class="post-tag-link" href="/tag/kan-fan-jiao-cheng/">#看番教程</a> </p><span class="meta-item">13317 字 · 22 分钟</span></div></header>
 
 <details class="post-toc"><summary>文章目录</summary><ul class="markdownIt-TOC"><li><a href="#第一部分资源搜索">第一部分：资源搜索</a><ul><li><a href="#以图搜图网站">以图搜图网站</a></li></ul></li><li><a href="#第二部分在线观看">第二部分：在线观看</a></li><li><a href="#第三部分资源下载">第三部分：资源下载</a><ul><li><a href="#bt资源网站">BT资源网站</a></li><li><a href="#字幕网站">字幕网站</a></li></ul></li><li><a href="#第四部分新番资讯">第四部分：新番资讯</a></li><li><a href="#第五部分动漫论坛">第五部分：动漫论坛</a><ul><li><a href="#目前国内有哪些-galgame-论坛或网络社区">目前国内有哪些 galgame 论坛或网络社区？</a></li></ul></li></ul></details>
 <div class="post-content"><p>从今天开始开一个新坑，教大家如何找动漫资源。本期我给大家讲讲如何找动画资源。（本文中提到的大部分网站是可以正常访问的）</p>
@@ -385,7 +401,7 @@
 <h5 id="月幕galgame"><strong>月幕Galgame</strong></h5>
 <p>月幕Galgame是一个以Galgame为主题的综合性爱好者社区，集游戏资讯、维基档案、文章、测评、特殊码、画札、手记等功能为一体，目的是建立一个除Galgame游戏资源获取外，从Galgame游玩上游到下游，全链路触及的Galgame爱好者平台。</p>
 <p>网址：<a href="https://www.ymgal.games/">https://www.ymgal.games/</a></p>
-</div><footer class="post-footer"><nav class="post-nav" aria-label="相邻文章"><div class="post-nav-prev"><a href="/post/Tutorial-2/" rel="prev">← 看番教程之「字幕组篇」</a></div><div class="post-nav-next"></div></nav></footer></article></div></main>
+</div><footer class="post-footer"><nav class="post-nav" aria-label="相邻文章"><div class="post-nav-prev"><a href="/post/Tutorial-2/" rel="prev">← 看番教程之「字幕组篇」</a></div><div class="post-nav-next"></div></nav></footer></div><aside class="post-toc-aside" id="post-toc-aside" aria-label="文章目录" hidden><nav class="post-toc-nav" id="post-toc-nav" aria-label="章节导航"></nav></aside></div></article></div></main>
 </div><footer class="footer-container"><div class="footer-content"><p class="footer-text">感受良好生活</p><p class="footer-text">©Minuo's blog</p></div></footer>
 <button class="back-top" aria-label="回到顶部">↑</button>
 <script src="/scripts/setup.js"></script>
@@ -395,5 +411,6 @@
 <script src="/scripts/animation.js"></script>
 <script src="/scripts/highlight.js"></script>
 <script src="/scripts/image-viewer.js"></script>
-<script src="/scripts/ui.js"></script><script>console.log("\n%c ✦ Gridea Pro v1.4.0 %c · Theme: yorukumo-classic v1.0.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
+<script src="/scripts/ui.js"></script>
+<script src="/scripts/post-toc.js"></script><script>console.log("\n%c ✦ Gridea Pro v1.4.0 %c · Theme: yorukumo-classic v1.0.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
 </body></html>

@@ -93,6 +93,22 @@
     font-weight: normal;
   }
 </style>
+<meta name="color-scheme" content="dark">
+<style>
+  :root {
+    color-scheme: dark;
+  }
+</style>
+<script>
+  (function () {
+    document.documentElement.setAttribute('data-theme', 'dark');
+    document.documentElement.classList.add('dark');
+    try {
+      localStorage.setItem('theme', 'dark');
+    } catch (e) {}
+  })();
+</script>
+
 </head><body class="" data-animation="true">
 <a class="skip-link" href="#main">跳至内容</a>
 <div id="swiper-container"><img src="/media/images/swiper.jpg" alt="" fetchpriority="high"><div class="shadow"></div></div>
@@ -103,7 +119,7 @@
 <li><a href="/">首页</a></li><li><a href="/post">博客</a></li><li><a href="/memos">闪念</a></li><li><a href="/archives">归档</a></li><li><a href="/tags">标签</a></li><li><a href="/links">友链</a></li>
 </ul></nav></div>
 
-<main class="post-page" id="main"><div class="post-container"><article class="post-article"><header class="post-header"><h1 class="post-title">看番教程之「压制组篇」</h1><div class="post-meta"><div class="meta-item"><time class="post-time" datetime="2026-12-05T01:24:23+08:00">2026-12-05</time></div><p class="meta-item"><a class="post-tag-link" href="/tag/anime/">#Anime</a> <a class="post-tag-link" href="/tag/kan-fan-jiao-cheng/">#看番教程</a> </p><span class="meta-item">30168 字 · 50 分钟</span></div></header>
+<main class="post-page" id="main"><div class="post-container"><article class="post-article"><div class="post-layout"><div class="post-main"><header class="post-header"><h1 class="post-title">看番教程之「压制组篇」</h1><div class="post-meta"><div class="meta-item"><time class="post-time" datetime="2026-12-05T01:24:23+08:00">2026-12-05</time></div><p class="meta-item"><a class="post-tag-link" href="/tag/anime/">#Anime</a> <a class="post-tag-link" href="/tag/kan-fan-jiao-cheng/">#看番教程</a> </p><span class="meta-item">30168 字 · 50 分钟</span></div></header>
 
 <details class="post-toc"><summary>文章目录</summary><ul class="markdownIt-TOC"><li><a href="#写在最前面">写在最前面：</a></li><li><a href="#压制组到底在干些什么">压制组到底在干些什么?</a></li><li><a href="#简单介绍一下什么是瑕疵">简单介绍一下什么是瑕疵:</a></li><li><a href="#锯齿aliasing">锯齿(aliasing)</a></li><li><a href="#拉丝横纹combing">拉丝/横纹(combing)</a></li><li><a href="#网络上的一些排名部分">网络上的一些排名（部分）</a></li><li><a href="#bd压制组部分开始">BD压制组部分开始</a></li><li><a href="#中文压制御三家">【中文压制御三家】</a></li><li><a href="#常见退休状态中文压制组和个人">【常见退休状态中文压制组和个人】</a></li><li><a href="#部分中文圈-bd-压制组个人">【部分中文圈 BD 压制组&amp;个人】</a></li><li><a href="#国内各字幕组及其下属的raw组">【国内各字幕组及其下属的Raw组】</a></li><li><a href="#国外压制组个人">【国外压制组&amp;个人】</a></li><li><a href="#韩国组">【韩国组】</a></li><li><a href="#日职">【日职】</a></li><li><a href="#tv片源组过气">【TV片源组（过气）】</a></li><li><a href="#web片源组">【web片源组】</a></li><li><a href="#后h组时代">【后H组时代】</a></li><li><a href="#网友对各压制组的评价">网友对各压制组的评价</a></li><li><a href="#anehenshinthora">ANE/Henshin/Thora</a></li><li><a href="#yousei">Yousei</a></li><li><a href="#ank">ANK</a></li><li><a href="#qts">QTS</a></li><li><a href="#u2">U2</a></li><li><a href="#jsum">jsum</a></li><li><a href="#vcb-studio">VCB-Studio</a></li><li><a href="#snow">Snow</a></li><li><a href="#dbd">DBD</a></li><li><a href="#reinforce">ReinForce</a></li><li><a href="#moozzi2">Moozzi2</a></li><li><a href="#ohys-raws和lowpower-raws">Ohys-Raws和LowPower-Raws</a></li><li><a href="#mawen1250">mawen1250</a></li><li><a href="#mawenfch和fussoir">mawen、fch和Fussoir</a></li><li><a href="#philosophy-raws">philosophy-raws</a></li><li><a href="#ai-raws">AI-Raws</a></li><li><a href="#littlebakas">LittleBakas！</a></li><li><a href="#uccuss">UCCUSS</a></li><li><a href="#philosophy">philosophy</a></li><li><a href="#lilith-nc">Lilith Nc</a></li><li><a href="#nan">Nan</a></li><li><a href="#日职-1">日职</a></li><li><a href="#一些零散的碎碎念">「一些零散的碎碎念」</a></li><li><a href="#参考资料">参考资料</a></li></ul></details>
 <div class="post-content"><h4 id="写在最前面">写在最前面：</h4>
@@ -572,7 +588,7 @@ roger是搞二压高压的没有可比性</p>
 <a href="https://vcb-s.com/archives/3822">https://vcb-s.com/archives/3822</a></p>
 <p>【NAZOrip】<br />
 <a href="https://nazorip.site/">https://nazorip.site/</a></p>
-</div><footer class="post-footer"><nav class="post-nav" aria-label="相邻文章"><div class="post-nav-prev"><a href="/post/SciComm/" rel="prev">← 视频格式基础知识</a></div><div class="post-nav-next"><a href="/post/Tutorial-2/" rel="next">看番教程之「字幕组篇」 →</a></div></nav></footer></article></div></main>
+</div><footer class="post-footer"><nav class="post-nav" aria-label="相邻文章"><div class="post-nav-prev"><a href="/post/SciComm/" rel="prev">← 视频格式基础知识</a></div><div class="post-nav-next"><a href="/post/Tutorial-2/" rel="next">看番教程之「字幕组篇」 →</a></div></nav></footer></div><aside class="post-toc-aside" id="post-toc-aside" aria-label="文章目录" hidden><nav class="post-toc-nav" id="post-toc-nav" aria-label="章节导航"></nav></aside></div></article></div></main>
 </div><footer class="footer-container"><div class="footer-content"><p class="footer-text">感受良好生活</p><p class="footer-text">©Minuo's blog</p></div></footer>
 <button class="back-top" aria-label="回到顶部">↑</button>
 <script src="/scripts/setup.js"></script>
@@ -582,5 +598,6 @@ roger是搞二压高压的没有可比性</p>
 <script src="/scripts/animation.js"></script>
 <script src="/scripts/highlight.js"></script>
 <script src="/scripts/image-viewer.js"></script>
-<script src="/scripts/ui.js"></script><script>console.log("\n%c ✦ Gridea Pro v1.4.0 %c · Theme: yorukumo-classic v1.0.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
+<script src="/scripts/ui.js"></script>
+<script src="/scripts/post-toc.js"></script><script>console.log("\n%c ✦ Gridea Pro v1.4.0 %c · Theme: yorukumo-classic v1.0.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
 </body></html>
